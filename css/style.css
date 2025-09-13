@@ -1,0 +1,161 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+header {
+  background: #1e3c72;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav a:hover,
+nav a.active {
+  color: #f0c330;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+.hero p {
+  margin-bottom: 20px;
+}
+.hero .btn {
+  background: #f0c330;
+  color: black;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.hero .btn:hover {
+  background: #ffc107;
+}
+
+/* Produk */
+.produk-container {
+  padding: 40px;
+  text-align: center;
+}
+.produk-container h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+.produk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #555;
+}
+.card span {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 10px;
+}
+.card button {
+  background: #1e3c72;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover {
+  background: #2a5298;
+}
+
+/* Form Kontak */
+.kontak-form {
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+}
+.kontak-form form {
+  display: flex;
+  flex-direction: column;
+}
+.kontak-form label {
+  margin: 10px 0 5px;
+}
+.kontak-form input,
+.kontak-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.kontak-form button {
+  margin-top: 15px;
+  background: #1e3c72;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.kontak-form button:hover {
+  background: #2a5298;
+}
+
+/* Footer */
+footer {
+  background: #1e3c72;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
